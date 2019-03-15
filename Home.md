@@ -1,7 +1,7 @@
 # AnaMorf: Morphological Quantification of Filamentous Microbes
 
 ## Introduction
-AnaMorf is a plug-in developed for the ImageJ platform (rsb.info.nih.gov/ij) to analyse the microscopic morphology of filamentous microbes. The program returns average data on a population of mycelial elements, using the descriptors projected area, circularity, total hyphal length, number of hyphal tips, hyphal growth unit, lacunarity and fractal dimension. The plug-in accepts as input a user-specified directory of images, analysing each and outputing tabulated results.
+AnaMorf is a plug-in developed for the [FIJI/ImageJ](http://fiji.sc/) platform to analyse the microscopic morphology of filamentous microbes. The program returns average data on a population of mycelial elements, using the descriptors projected area, circularity, total hyphal length, number of hyphal tips, hyphal growth unit, lacunarity and fractal dimension. The plug-in accepts as input a user-specified directory of images, analysing each and outputing tabulated results.
 
 For the full algorithmic details of AnaMorf, please consult the following publications:
 
@@ -10,7 +10,9 @@ For the full algorithmic details of AnaMorf, please consult the following public
 
 ## Installation
 
-AnaMorf may be installed by downloading the latest Ana_Morf_v#.###.zip (available through the [Downloads](https://bitbucket.org/djpbarry/anamorf/downloads) icon on the left), unpacking the zip archive, copying all the jar files to the ImageJ plugins folder (.\ImageJ\plugins) and restarting ImageJ. The command *AnaMorf > Batch Analyser* should then be visible under the *Plugins* menu. Sample data is also included in the zip archive, together with javadocs (for developers).
+The easiest way to get the latest version of AnaMorf is from within Fiji. Run the Fiji updater by following the instructions [here](http://fiji.sc/How_to_follow_a_3rd_party_update_site) and look for "CALM" under the list of update sites. Updating Fiji in this manner will ensure that you always have the latest available version of AnaMorf.
+
+Otherwise, AnaMorf may be installed by downloading the latest Ana_Morf_v#.###.zip (available through the [Downloads](https://bitbucket.org/djpbarry/anamorf/downloads) icon on the left), unpacking the zip archive, copying all the jar files to the ImageJ plugins folder (.\ImageJ\plugins) and restarting ImageJ. The command _CALM > AnaMorf > Batch Analyser_ should then be visible under the _Plugins_ menu. Sample data is also included in the zip archive, together with javadocs (for developers). AnaMorf has been tested with ImageJ version 1.52i and Java 8 update 151.
 
 ## User Interface
 
