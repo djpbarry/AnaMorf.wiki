@@ -10,9 +10,7 @@ For the full algorithmic details of AnaMorf, please consult the following public
 
 ## Installation
 
-The easiest way to get the latest version of AnaMorf is from within Fiji. Run the Fiji updater by following the instructions [here](http://fiji.sc/How_to_follow_a_3rd_party_update_site) and look for "CALM" under the list of update sites. Updating Fiji in this manner will ensure that you always have the latest available version of AnaMorf.
-
-Otherwise, AnaMorf may be installed by downloading the [latest release](https://github.com/djpbarry/AnaMorf/releases), unpacking the Ana_Morf_v#.###.zip archive, copying all the jar files to the ImageJ plugins folder (.\ImageJ\plugins) and restarting ImageJ. The command _AnaMorf > Batch Analyser_ should then be visible under the _Plugins_ menu. Sample data is also included in the zip archive, together with javadocs (for developers). AnaMorf has been tested with ImageJ version 1.52i and Java 8 update 151.
+Run the Fiji updater by following the instructions [here](http://fiji.sc/How_to_follow_a_3rd_party_update_site) and look for "CALM" under the list of update sites. Updating Fiji in this manner will ensure that you always have the latest available version of AnaMorf.
 
 ## User Interface
 
