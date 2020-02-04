@@ -34,11 +34,11 @@ When the *OK* button is clicked, a dialog opens for the user to specify the dire
 
 * Projected Area (Ap): the projected area of an object in square microns.
 * Circularity (C): defined as C = Ap\(4 * P^2), where P is the length of the perimeter.
-* Total Length (Lh): the total length (in microns) of a mycelial structure. This length is estimated from skeletonised, binary representations of each structure.
+* Total Length (Lh): the total length (in microns) of a structure. This length is estimated from skeletonised, binary representations of each structure.
 * Number of End-Points (N): the number of tips on a structure, estimated as the number of 'end-points' on a skeletonised, binary representation.
 * Number of Branch-Points (Nb): the number of branches on a structure, estimated as the number of crossing points on a skeletonised, binary representation.
 * Hyphal Growth Unit (Lhgu): the number of tips per unit length, Lhgu = Lh / N.
-* Box-Counting Fractal Dimension (Db): a measure of the 'self-similarity' of an object, or the degree to which a mycelium fills space.
+* Box-Counting Fractal Dimension (Db): a measure of the 'self-similarity' of an object, or the degree to which a structure fills space.
 * Fourier Fractal Dimension (Df): An alternative form of the fractal dimension, evaluated based on an analysis of the spectral periodicity of the structure boundary, which has been shown to correlate strongly with branching frequency.
 * Lacunarity (L): defined as L = |<sigma>^2 / **x**^2 - 1.0|, where where **x** is the average luminance value of pixels within an object boundary (so internal 'holes' are included) and <sigma>^2 is the variance of the luminance values. This represents an estimation of how a structure fills space.
 
