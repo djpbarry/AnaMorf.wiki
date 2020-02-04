@@ -1,7 +1,7 @@
 # AnaMorf: Morphological Quantification of Filamentous Structures
 
 ## Introduction
-AnaMorf is a plug-in developed for the [FIJI/ImageJ](http://fiji.sc/) platform to analyse the microscopic morphology of filamentous microbes. The program returns average data on a population of mycelial elements, using the descriptors projected area, circularity, total hyphal length, number of hyphal tips, hyphal growth unit, lacunarity and fractal dimension. The plug-in accepts as input a user-specified directory of images, analysing each and outputing tabulated results.
+AnaMorf is a plug-in originally developed for the [FIJI/ImageJ](http://fiji.sc/) platform to analyse the microscopic morphology of filamentous microbes. However, it is suitable for the analysis of any filamentous structure. The Plugin returns average data on a population of filamentous structures, using the descriptors projected area, circularity, total length, number of tips, ratio of total length to tips, lacunarity and fractal dimension. The plug-in accepts as input a user-specified directory of images, analysing each and outputing tabulated results.
 
 For the full algorithmic details of AnaMorf, please consult the following publications:
 
@@ -26,28 +26,28 @@ When the *OK* button is clicked, a dialog opens for the user to specify the dire
 
 * Image Format: the file extension (BMP, GIF, JPG, PNG, TIF) of the images to be analysed.
 * Image Resolution: the side length of one pixel (in microns/pixel) in the images to be analysed.
-* Minimum Branch Length: the minimum line length (in microns) required to recognize a branch as a 'true' mycelial branch, rather than an artifact of skeletonization, for example.
-* Maximum Circularity: a morphological threshold used to distinguish between mycelial objects and unwanted artifacts. Objects with a circularity greater than this threshold value are not analysed.
+* Minimum Branch Length: the minimum line length (in microns) required to recognize a branch as a 'true' branch, rather than an artifact of skeletonization, for example.
+* Maximum Circularity: a morphological threshold used to distinguish between objects and unwanted artifacts. Objects with a circularity greater than this threshold value are not analysed.
 * Minimum Area: the minimum area (in microns) required for an object to be analysed and included in the results.
 
 ### Output Data
 
 * Projected Area (Ap): the projected area of an object in square microns.
 * Circularity (C): defined as C = Ap\(4 * P^2), where P is the length of the perimeter.
-* Total Length (Lh): the total length (in microns) of a mycelial structure. This length is estimated from skeletonised, binary representations of each mycelium.
-* Number of End-Points (N): the number of hyphal tips on a mycelial structure, estimated as the number of 'end-points' on a skeletonised, binary representation.
-* Number of Branch-Points (Nb): the number of hyphal branches on a mycelial structure, estimated as the number of crossing points on a skeletonised, binary representation.
-* Hyphal Growth Unit (Lhgu): the number of hyphal tips per unit length, Lhgu = Lh / N.
+* Total Length (Lh): the total length (in microns) of a mycelial structure. This length is estimated from skeletonised, binary representations of each structure.
+* Number of End-Points (N): the number of tips on a structure, estimated as the number of 'end-points' on a skeletonised, binary representation.
+* Number of Branch-Points (Nb): the number of branches on a structure, estimated as the number of crossing points on a skeletonised, binary representation.
+* Hyphal Growth Unit (Lhgu): the number of tips per unit length, Lhgu = Lh / N.
 * Box-Counting Fractal Dimension (Db): a measure of the 'self-similarity' of an object, or the degree to which a mycelium fills space.
-* Fourier Fractal Dimension (Df): An alternative form of the fractal dimension, evaluated based on an analysis of the spectral periodicity of the mycelial boundary, which has been shown to correlate strongly with branching frequency.
-* Lacunarity (L): defined as L = |<sigma>^2 / **x**^2 - 1.0|, where where **x** is the average luminance value of pixels within an object boundary (so internal 'holes' are included) and <sigma>^2 is the variance of the luminance values. This represents an estimation of how a mycelium fills space.
+* Fourier Fractal Dimension (Df): An alternative form of the fractal dimension, evaluated based on an analysis of the spectral periodicity of the structure boundary, which has been shown to correlate strongly with branching frequency.
+* Lacunarity (L): defined as L = |<sigma>^2 / **x**^2 - 1.0|, where where **x** is the average luminance value of pixels within an object boundary (so internal 'holes' are included) and <sigma>^2 is the variance of the luminance values. This represents an estimation of how a structure fills space.
 
 ## Advanced Settings
 
 * Light/Dark Background: specifies whether the images consist of dark objects against a white background (typical of conventional light microscopy) or light objects against a dark background (typical of fluorescence microscopy).
-* Remove Uneven Background: if ticked, background correction will be performed using ImageJ's implementation of the 'Rolling Ball' algorithm. Generally, background correction is desirable, but can have unexpected effects if large, dense mycelia are being analysed.
+* Remove Uneven Background: if ticked, background correction will be performed using ImageJ's implementation of the 'Rolling Ball' algorithm. Generally, background correction is desirable, but can have unexpected effects if large, dense structures are being analysed.
 * Maximum Object Size: estimated size of the largest object in the image. This parameter is used to determine the radius of the rolling ball filter for background subtraction.
-* Separate Touching Objects: perform watershed segmentation to break apart touching objects. This can be useful for when analysing images of fungal spores or pellets, for example.
+* Separate Touching Objects: perform watershed segmentation to break apart touching objects.
 * Create Mask Images: if ticked, a folder (as a subdirectory within the folder containing the analysed images) will be created containing a binary image of each object analysed, together with a skeletonised version, with branch-points and end-points highlighted:
 
 ![Input.png](https://bitbucket.org/repo/Eg8ojn/images/1867242886-Input.png) ![Output.png](https://bitbucket.org/repo/Eg8ojn/images/4120068407-Output.png)
